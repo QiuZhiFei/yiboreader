@@ -1,14 +1,11 @@
 # encoding: utf-8
 
-import os
+WB_ACCOUNT = 'qiuzhifei521@gmail.com'
+WB_PASSWD = 'qiuzhifei131'
 
-# Credentials are supplied at runtime and are never committed.
-WB_ACCOUNT = os.environ.get("WB_ACCOUNT", "")
-WB_PASSWD = os.environ.get("WB_PASSWD", "")
+FM_CHL = '#fm-feedback'
+DONGXI_CHL = '#dongxi'
 
-FM_CHL = "#fm-feedback"
-DONGXI_CHL = "#dongxi"
+DB_PATH = 'db.json'
 
-DB_PATH = "db.json"
-
-PRE_MID = "pre_mid"
+PRE_MID = 'pre_mid'
